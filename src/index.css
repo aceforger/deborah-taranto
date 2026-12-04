@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap");
+
+@theme {
+  --color-canvas: #fbf9f6;
+  --color-ink: #1c1c1c;
+  --color-ink-light: #4a4a4a;
+  --color-border: #e5e0d8;
+
+  /* Memoir Colors (Ocean/Sunset) */
+  --color-memoir-light: #e6f0f5;
+  --color-memoir-blue: #5b7c99;
+  --color-memoir-sun: #e8c07d;
+
+  /* Fantasy Colors (Sepia/Bronze) */
+  --color-fantasy-light: #f3efe6;
+  --color-fantasy-dark: #3b3025;
+  --color-fantasy-gold: #a88b5e;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: var(--color-canvas);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    color: var(--color-ink);
+    line-height: 1.15;
+    font-weight: 600;
+  }
+  ::selection {
+    background: var(--color-ink);
+    color: var(--color-canvas);
+  }
+}
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Cinematic Book Shadow */
+.book-3d {
+  box-shadow:
+    15px 20px 40px rgba(0, 0, 0, 0.15),
+    -5px 0 15px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.5s ease;
+}
+.book-3d:hover {
+  transform: translateY(-10px) rotate(-1deg) scale(1.02);
+  box-shadow:
+    20px 30px 50px rgba(0, 0, 0, 0.2),
+    -5px 0 15px rgba(0, 0, 0, 0.05);
+}
