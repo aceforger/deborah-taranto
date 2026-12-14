@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import Header from "./components/Header";
 import Hero from "./sections/Hero";
 import BookFeature from "./components/BookFeature";
+import ColorBand from "./sections/ColorBand"; // <-- NEW
 import About from "./sections/About";
 import Contact from "./sections/Contact";
 import { site } from "./data/site";
@@ -32,6 +33,7 @@ export default function App() {
       <main className="flex-1">
         <Hero />
         <BookFeature book={memoir} />
+        <ColorBand /> {/* <-- ADDED HERE */}
         <BookFeature book={fantasy} reverse={true} />
         <About />
         <Contact />

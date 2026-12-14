@@ -7,15 +7,19 @@
   --color-ink-light: #4a4a4a;
   --color-border: #e5e0d8;
 
-  /* Memoir Colors (Ocean/Sunset) */
-  --color-memoir-light: #e6f0f5;
-  --color-memoir-blue: #5b7c99;
-  --color-memoir-sun: #e8c07d;
+  /* Memoir Colors (Ocean/Sunset) - RICHER */
+  --color-memoir-light: #d4e8f5;
+  --color-memoir-blue: #2b6b9e;
+  --color-memoir-deep: #1a4a73;
+  --color-memoir-sun: #f4a261;
+  --color-memoir-coral: #e76f51;
 
-  /* Fantasy Colors (Sepia/Bronze) */
-  --color-fantasy-light: #f3efe6;
+  /* Fantasy Colors (Sepia/Bronze) - RICHER */
+  --color-fantasy-light: #f5e6c8;
   --color-fantasy-dark: #3b3025;
-  --color-fantasy-gold: #a88b5e;
+  --color-fantasy-gold: #c9a227;
+  --color-fantasy-amber: #d4a017;
+  --color-fantasy-ember: #b5651d;
 
   --font-serif: "Playfair Display", Georgia, serif;
   --font-sans: "Inter", system-ui, sans-serif;

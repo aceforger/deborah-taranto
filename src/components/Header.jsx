@@ -61,6 +61,12 @@ export default function Header() {
         <nav className="hidden md:flex items-center gap-8">
           {[
             {
+              label: "Home",
+              id: "home",
+              hoverColor: "group-hover:text-ink",
+              underlineColor: "bg-ink",
+            },
+            {
               label: "Memoir",
               id: "nine-ways",
               hoverColor: "group-hover:text-memoir-blue",

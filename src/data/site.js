@@ -64,10 +64,10 @@ export const site = {
           text: "The difficulties in caring for an aging parent are multiplied when dementia is added to the mix. Taranto’s memoir is a touching story of a daughter’s struggle. I laughed and I cried.",
           reviewer: "Amazon Customer",
         },
-        {
-          text: "This memoir is both extremely sad and abundantly funny. It is riveting. I found myself both laughing and crying at the same moment!",
-          reviewer: "Amazon Customer",
-        },
+        // {
+        //   text: "This memoir is both extremely sad and abundantly funny. It is riveting. I found myself both laughing and crying at the same moment!",
+        //   reviewer: "Amazon Customer",
+        // },
       ],
     },
     {
