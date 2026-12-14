@@ -35,11 +35,11 @@ export default function Hero() {
 
       <div className="max-w-6xl mx-auto px-6 relative z-10 w-full">
         {/* Top Title */}
-        <div className="text-center mb-16 md:mb-24 reveal">
+        <div className="text-center mb-12 md:mb-24 reveal">
           <p className="text-xs font-bold tracking-[0.3em] uppercase text-ink-light mb-4">
             Author · Educator · Storyteller
           </p>
-          <h1 className="text-5xl md:text-7xl lg:text-8xl text-ink mb-6 font-serif">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl text-ink mb-3 font-serif">
             Deborah J. Taranto
           </h1>
           <p className="text-lg md:text-xl text-ink-light max-w-2xl mx-auto font-medium">
@@ -56,7 +56,7 @@ export default function Hero() {
             className="reveal flex flex-col items-center text-center group cursor-pointer"
             onClick={(e) => scrollToId(e, "nine-ways")}
           >
-            <div className="relative mb-8 w-48 md:w-64">
+            <div className="relative mb-4 w-48 md:w-64">
               <div className="absolute inset-0 bg-memoir-blue/40 blur-3xl rounded-full scale-110 group-hover:scale-125 transition-transform duration-700" />
               <div className="absolute inset-0 bg-memoir-coral/30 blur-2xl rounded-full scale-90 group-hover:scale-100 transition-transform duration-700 delay-100" />
               <img
